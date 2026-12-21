@@ -1,0 +1,4 @@
+Diccionario: 49 lemmas
+md5: 50000 intentos en 0.0636s -> 785,912.7 intentos/s | 49 lemmas ≈ 0.000062s
+sha256: 50000 intentos en 0.1017s -> 491,676.4 intentos/s | 49 lemmas ≈ 0.000100s
+pbkdf2: 20 intentos en 1.0907s -> 18.3 intentos/s | 49 lemmas ≈ 2.672252s

@@ -1,0 +1,11 @@
+# Comandos ejecutados en orden — Lab Extra 4 (Grupo 04)
+
+git checkout -b labextra4-grupo04 main
+python3 -m py_compile entregas/labextra4/grupo04/cracker.py
+python3 entregas/labextra4/grupo04/cracker.py crackear labs/labextra4-cracking/caso/sombra.txt labs/labextra4-cracking/caso/diccionario.txt > entregas/labextra4/grupo04/evidencia/salidas/01-crackear-diccionario.txt
+python3 entregas/labextra4/grupo04/cracker.py crackear labs/labextra4-cracking/caso/sombra.txt labs/labextra4-cracking/caso/diccionario.txt --reglas > entregas/labextra4/grupo04/evidencia/salidas/02-crackear-reglas.txt
+python3 entregas/labextra4/grupo04/cracker.py descifrar labs/labextra4-cracking/caso/loot/operador.enc --password riverplate
+python3 entregas/labextra4/grupo04/cracker.py descifrar labs/labextra4-cracking/caso/loot/analista.enc --password matecocido
+python3 entregas/labextra4/grupo04/cracker.py descifrar labs/labextra4-cracking/caso/loot/admin.enc --password phantom2026
+# Salidas de descifrado concatenadas en entregas/labextra4/grupo04/evidencia/salidas/03-descifrar-loots.txt
+# Benchmark de hash_de (50k md5, 50k sha256, 20 pbkdf2-200k) -> entregas/labextra4/grupo04/evidencia/salidas/04-benchmark-velocidad.txt

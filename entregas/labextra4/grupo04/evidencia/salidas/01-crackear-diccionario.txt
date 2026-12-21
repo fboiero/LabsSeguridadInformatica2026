@@ -1,0 +1,10 @@
+  [HIT] operador (md5): 8 intentos en 0.0001s
+  [HIT] analista (sha256): 11 intentos en 0.0000s
+  [MISS] admin (sha256): 49 intentos en 0.0001s
+  [MISS] root (pbkdf2): 5 intentos en 0.2027s
+  ✓ operador: riverplate
+  ✓ analista: matecocido
+  ✗ admin: no cayó (¿falta una regla? ¿es pbkdf2?)
+  ✗ root: no cayó (¿falta una regla? ¿es pbkdf2?)
+
+2/4 contraseñas recuperadas
