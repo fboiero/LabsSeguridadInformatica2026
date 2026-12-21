@@ -1,0 +1,3 @@
+TOKEN_ADMIN: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkaWVnbyIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc5Nzg5MjUzNCwiZXhwIjoxNzk3ODk2MTM0fQ.Q19u-ix6HvmETd3QqUHvib9Do7vTESI03bAUp43xqGk
+GET /admin -> HTTP 200
+{"panel": "admin", "auditoria": "FLAG{jwt_forjado_admin}"}

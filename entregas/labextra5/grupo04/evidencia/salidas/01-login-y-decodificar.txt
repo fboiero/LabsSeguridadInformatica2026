@@ -1,0 +1,15 @@
+GET /login?user=diego&pass=diego123 -> HTTP 200
+TOKEN: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkaWVnbyIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzk3ODkyNTMzLCJleHAiOjE3OTc4OTYxMzMsIm5vdGFfaW50ZXJuYSI6ImRlcGxveS10YWcgRkxBR3tqd3Rfc29sb19iYXNlNjR9In0.IYXPDnBZAHKqLTKMC4K_lgmUo_SzfPSdmG4aM52u_LY
+
+HEADER:  {
+  "alg": "HS256",
+  "typ": "JWT"
+}
+PAYLOAD: {
+  "sub": "diego",
+  "role": "user",
+  "iat": 1797892533,
+  "exp": 1797896133,
+  "nota_interna": "deploy-tag FLAG{jwt_solo_base64}"
+}
+FIRMA:   2185cf0e70590072aa2d328c0b82bf96…
