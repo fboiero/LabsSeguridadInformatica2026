@@ -1,0 +1,3 @@
+TOKEN_MARIA: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtYXJpYSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzk3ODkyNTM0LCJleHAiOjE3OTc4OTYxMzR9.POBxHA69WfGIHRCBBeqGkb1NoSZVM37J0XzYwViZGE8
+GET /perfil -> HTTP 200
+{"usuario": "maria", "role": "user", "datos": "Legajo 1007 \u2014 Finanzas. Nota confidencial: FLAG{jwt_suplantacion_idor}"}

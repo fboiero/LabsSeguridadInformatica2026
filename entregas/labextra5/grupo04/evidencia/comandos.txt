@@ -1,0 +1,13 @@
+# Comandos ejecutados en orden — Lab Extra 5 (Grupo 04)
+
+git checkout -b labextra5-grupo04 main
+python3 -m py_compile entregas/labextra5/grupo04/jwt_tool.py
+PORT=18351 python3 labs/labextra5-jwt/objetivo/server.py
+curl "http://127.0.0.1:18351/login?user=diego&pass=diego123"
+python3 entregas/labextra5/grupo04/jwt_tool.py decodificar <token> > entregas/labextra5/grupo04/evidencia/salidas/01-login-y-decodificar.txt
+python3 entregas/labextra5/grupo04/jwt_tool.py crackear <token> labs/labextra5-jwt/caso/diccionario.txt > entregas/labextra5/grupo04/evidencia/salidas/02-crackear-secreto.txt
+python3 entregas/labextra5/grupo04/jwt_tool.py forjar mate123 --sub diego --role admin
+curl -H "Authorization: Bearer <token_admin>" http://127.0.0.1:18351/admin > entregas/labextra5/grupo04/evidencia/salidas/03-forja-r2-admin.txt
+python3 entregas/labextra5/grupo04/jwt_tool.py forjar mate123 --sub maria --role user
+curl -H "Authorization: Bearer <token_maria>" http://127.0.0.1:18351/perfil > entregas/labextra5/grupo04/evidencia/salidas/04-forja-r3-maria.txt
+# Control de sanidad (403 token real en /admin, 401 firma alterada, 401 alg:none) -> entregas/labextra5/grupo04/evidencia/salidas/05-sanidad-y-alg-none.txt

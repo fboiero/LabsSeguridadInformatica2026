@@ -1,0 +1,4 @@
+(a) Token real de diego en /admin -> HTTP 403: {"error": "solo administradores"}
+(b) Token forjado con 1 char alterado en firma -> HTTP 401: {"error": "token invalido o expirado"}
+(c) Token alg:none con firma vacia -> HTTP 401: {"error": "token invalido o expirado"}
+TOKEN_NONE: eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiJkaWVnbyIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc5Nzg5MjUzNCwiZXhwIjoxNzk3ODk2MTM0fQ.
