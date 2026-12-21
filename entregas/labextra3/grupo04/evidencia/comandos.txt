@@ -1,0 +1,8 @@
+# Comandos ejecutados en orden — Lab Extra 3 (Grupo 04)
+
+git checkout -b labextra3-grupo04 main
+python3 -m py_compile entregas/labextra3/grupo04/objetivo/server.py
+python3 labs/labextra3-hardening/verificar-defensa.py > entregas/labextra3/grupo04/evidencia/salidas/01-verificador-inicial.txt
+python3 labs/labextra3-hardening/verificar-defensa.py --dir entregas/labextra3/grupo04/objetivo > entregas/labextra3/grupo04/evidencia/salidas/02-verificador-final.txt
+# Verificación funcional de regresión y variantes de D5 (puerto 18343) -> entregas/labextra3/grupo04/evidencia/salidas/03-regresion-funcional.txt
+git diff --no-index labs/labextra3-hardening/objetivo/server.py entregas/labextra3/grupo04/objetivo/server.py > entregas/labextra3/grupo04/evidencia/salidas/04-diff-server.txt
