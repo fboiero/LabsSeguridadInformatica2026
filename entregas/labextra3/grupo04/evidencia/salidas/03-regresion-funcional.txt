@@ -1,0 +1,11 @@
+GET /: HTTP 200 | Server='WebServer ' | body='<h1>PhantomCorp</h1><p>Portal de empleados.</p>'
+GET /robots.txt: HTTP 200 | Server='WebServer ' | body='User-agent: *\nDisallow:'
+GET /login (legitimo): HTTP 200 | Server='WebServer ' | body='<h1>Bienvenido, admin</h1>'
+GET /login (invalido): HTTP 401 | Server='WebServer ' | body='<h1>Credenciales inválidas</h1>'
+GET /descargar?archivo=manual.txt: HTTP 200 | Server='WebServer ' | body='Manual de la intranet PhantomCorp.'
+GET /descargar (traversal ../ directo): HTTP 404 | Server='WebServer ' | body='no encontrado'
+GET /descargar (traversal %2e%2e%2f): HTTP 404 | Server='WebServer ' | body='no encontrado'
+GET /descargar (traversal ....//): HTTP 404 | Server='WebServer ' | body='no encontrado'
+GET /api/status: HTTP 404 | Server='WebServer ' | body='404 - no existe'
+GET /backup: HTTP 404 | Server='WebServer ' | body='404 - no existe'
+ASSERTS: OK (sin regresion funcional y variantes bloqueadas)
